@@ -1,0 +1,31 @@
+vehicle_id,type,capacity,model,registration_number,other_specs
+1,Truck,14689,Volvo,О491AK 07,-
+2,Truck,19187,Mercedes Sprinter,Р519ТН 134,-
+3,Van,17895,Volvo,О624AО 126,-
+4,Bus,1874,Mercedes Sprinter,002D000 18,-
+5,Truck,14710,MAN,У959СС 88,-
+6,Van,7847,Ford Transit,СС0738 19,-
+7,Bus,4089,Volvo,У8336 51,-
+8,Van,17408,KAMAZ,005D352 96,-
+9,Bus,5545,MAN,У3931 67,-
+10,Truck,4762,GAZelle,УУ4595 56,-
+11,Bus,5115,MAN,MУ504 18,-
+12,Truck,16992,Volvo,BС809 51,-
+13,Van,8634,Ford Transit,005D028 05,-
+14,Van,5236,KAMAZ,О3704 70,-
+15,Bus,4152,Volvo,002T511 199,-
+16,Truck,13098,MAN,ТР092 82,-
+17,Van,17840,Mercedes Sprinter,СA6984 41,-
+18,Truck,19613,GAZelle,Р3991 06,-
+19,Truck,19221,KAMAZ,РE1757 06,-
+20,MiniVan,6342,GAZelle,KA524 04,-
+21,Truck,18748,Volvo,ТН884 763,-
+22,Bus,14496,GAZelle,О2849 59,-
+23,Truck,17152,MAN,СС9559 763,-
+24,MiniVan,7898,GAZelle,6064AР 35,-
+25,Van,19810,Ford Transit,007CD3 63,-
+26,MiniVan,1560,KAMAZ,006T459 94,-
+27,MiniVan,15408,KAMAZ,002D254 51,-
+28,Bus,817,Volvo,A249УB 53,-
+29,Truck,3923,GAZelle,9513BС 04,-
+30,Bus,13926,GAZelle,НE7327 71,-
